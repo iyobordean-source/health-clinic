@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare+ | Premium Health Clinic</title>
+  <meta name="description" content="World-class healthcare with cutting-edge technology and compassionate care.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero">
+        <div class="nav-logo-icon">
+          <span class="material-icons-round">local_hospital</span>
+        </div>
+        <span class="nav-logo-text">Medi<span style="color: var(--accent)">Care</span>+</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="#appointment">Book Appointment</a></li>
+      </ul>
+
+      <button class="nav-mobile-btn" id="navToggle">
+        <span class="material-icons-round">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          World-Class Healthcare
+        </div>
+
+        <h1 class="hero-title">
+          Your Health,<br>
+          <em class="text-gradient">Our Priority</em><br>
+          Always
+        </h1>
+
+        <p class="hero-subtitle">
+          Experience the future of medicine with our team of 120+ world-renowned specialists,
+          cutting-edge diagnostics, and personalized care plans designed for you.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="smoothScroll('#appointment')">
+            <span class="material-icons-round">calendar_month</span>
+            Book Appointment
+          </button>
+          <button class="btn-secondary" onclick="smoothScroll('#services')">
+            <span class="material-icons-round">play_circle</span>
+            Our Services
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num" style="color: var(--accent)">25K+</div>
+            <div class="hero-stat-label">Patients Treated</div>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <div class="hero-stat-num" style="color: var(--accent2)">120+</div>
+            <div class="hero-stat-label">Specialists</div>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <div class="hero-stat-num" style="color: #06d6a0">98%</div>
+            <div class="hero-stat-label">Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-3d-scene">
+          <div class="hero-blob"></div>
+          <div class="hero-ring hero-ring-1"></div>
+          <div class="hero-ring hero-ring-2"></div>
+          <div class="hero-ring hero-ring-3"></div>
+
+          <div class="hero-orbit-dot orbit-dot-1"></div>
+          <div class="hero-orbit-dot orbit-dot-2"></div>
+          <div class="hero-orbit-dot orbit-dot-3"></div>
+
+          <div class="hero-center-card">
+            <span class="material-icons-round">local_hospital</span>
+            <span class="hero-center-label">MediCare+</span>
+          </div>
+
+          <div class="hero-float-card hero-float-card-1">
+            <div class="float-card-icon" style="background: rgba(239,71,111,0.15)">
+              <span class="material-icons-round" style="color: #ef476f">favorite</span>
+            </div>
+            <div>
+              <div class="float-card-title">Heart Rate</div>
+              <div class="float-card-sub">72 BPM — Normal</div>
+            </div>
+          </div>
+
+          <div class="hero-float-card hero-float-card-2">
+            <div class="float-card-icon" style="background: rgba(6,201,168,0.15)">
+              <span class="material-icons-round" style="color: var(--accent)">verified</span>
+            </div>
+            <div>
+              <div class="float-card-title">JCI Accredited</div>
+              <div class="float-card-sub">International Standard</div>
+            </div>
+          </div>
+
+          <div class="hero-float-card hero-float-card-3">
+            <div class="float-card-icon" style="background: rgba(17,138,178,0.15)">
+              <span class="material-icons-round" style="color: var(--accent2)">schedule</span>
+            </div>
+            <div>
+              <div class="float-card-title">24/7 Available</div>
+              <div class="float-card-sub">Emergency Care</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Section -->
+  <div class="marquee-section">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- Services Section -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <span class="material-icons-round">medical_services</span>
+          Our Specialties
+        </div>
+        <h2 class="section-title">
+          Expert Care Across<br>
+          <span class="text-gradient">Every Discipline</span>
+        </h2>
+        <p class="section-desc">
+          From routine check-ups to complex surgical procedures, our specialists deliver
+          exceptional outcomes using the most advanced medical technology available.
+        </p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <div class="stats-section">
+    <div class="container">
+      <div class="stats-grid" id="statsGrid"></div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left">
+          <div class="about-image-bg"></div>
+          <img src="https://images.pexels.com/photos/3786157/pexels-photo-3786157.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern clinic interior" class="about-image-main">
+          <div class="about-float-badge about-float-badge-1">
+            <div class="badge-num" style="color: var(--accent)">15+</div>
+            <div class="badge-text">Years of Excellence</div>
+          </div>
+          <div class="about-float-badge about-float-badge-2">
+            <div class="badge-num" style="color: var(--accent2)">98%</div>
+            <div class="badge-text">Patient Satisfaction</div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <div class="section-label">
+            <span class="material-icons-round">info</span>
+            About MediCare+
+          </div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 20px">
+            Where Healing Meets<br>
+            <span class="text-gradient">Innovation</span>
+          </h2>
+          <p class="section-desc" style="text-align: left; margin-bottom: 16px">
+            Founded in 2009, MediCare+ has grown to become the region's most trusted healthcare
+            institution. We combine clinical excellence with compassionate care, ensuring every
+            patient receives treatment that is both world-class and deeply personal.
+          </p>
+          <p class="section-desc" style="text-align: left; margin-bottom: 32px">
+            Our 280,000 sq ft facility houses over 400 beds, 32 operating theatres, and the
+            most advanced diagnostic equipment in the country — all under one roof.
+          </p>
+
+          <button class="btn-primary" style="margin-bottom: 36px">
+            <span class="material-icons-round">explore</span>
+            Discover Our Story
+          </button>
+
+          <div class="about-features" id="aboutFeatures"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section section-alt" id="doctors">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <span class="material-icons-round">group</span>
+          Our Specialists
+        </div>
+        <h2 class="section-title">
+          Meet the Doctors Who<br>
+          <span class="text-gradient">Care for You</span>
+        </h2>
+        <p class="section-desc">
+          Our team of internationally trained specialists brings decades of combined experience
+          and a shared commitment to exceptional patient outcomes.
+        </p>
+      </div>
+
+      <div class="team-grid" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <span class="material-icons-round">format_quote</span>
+          Patient Stories
+        </div>
+        <h2 class="section-title">
+          Trusted by Thousands,<br>
+          <span class="text-gradient">Loved by All</span>
+        </h2>
+        <p class="section-desc">
+          Real experiences from real patients. Their stories drive our commitment to
+          delivering healthcare that truly makes a difference.
+        </p>
+      </div>
+    </div>
+
+    <div class="testimonials-track-wrap">
+      <div class="testimonials-track" id="testimonialTrack"></div>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section class="section section-alt appointment-section" id="appointment">
+    <div class="container">
+      <div class="appointment-grid">
+        <div class="reveal-left">
+          <div class="section-label">
+            <span class="material-icons-round">calendar_month</span>
+            Book a Visit
+          </div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 20px">
+            Schedule Your<br>
+            <span class="text-gradient">Appointment</span>
+          </h2>
+          <p class="section-desc" style="text-align: left; margin-bottom: 40px">
+            Your health journey begins with a single step. Book an appointment with one of our
+            specialists today and experience care that is as unique as you are.
+          </p>
+
+          <div class="appointment-perks" id="perksContainer"></div>
+        </div>
+
+        <div class="appointment-form-wrap reveal-right">
+          <h3 class="form-title">Request an Appointment</h3>
+          <p class="form-subtitle">Fill in your details and we'll confirm within 2 hours.</p>
+
+          <form id="appointmentForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label">Full Name</label>
+                <input class="form-input" placeholder="John Doe" name="name" required>
+              </div>
+              <div class="form-field">
+                <label class="form-label">Phone Number</label>
+                <input class="form-input" placeholder="+1 (555) 000-0000" name="phone" required>
+              </div>
+              <div class="form-field">
+                <label class="form-label">Email Address</label>
+                <input class="form-input" type="email" placeholder="john@example.com" name="email" required>
+              </div>
+              <div class="form-field">
+                <label class="form-label">Department</label>
+                <select class="form-select" name="service" required id="serviceSelect">
+                  <option value="">Select department</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label class="form-label">Preferred Date</label>
+                <input class="form-input" type="date" name="date" required style="color-scheme: dark">
+              </div>
+              <div class="form-field full">
+                <label class="form-label">Message (Optional)</label>
+                <textarea class="form-textarea" placeholder="Describe your symptoms or reason for visit..." name="message"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary form-submit">
+              <span class="material-icons-round">send</span>
+              Confirm Appointment
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">
+          <span class="material-icons-round">location_on</span>
+          Find Us
+        </div>
+        <h2 class="section-title">
+          We Are Here<br>
+          <span class="text-gradient">For You</span>
+        </h2>
+        <p class="section-desc">
+          Conveniently located in the heart of the city with ample parking and easy
+          public transport access. We're always just a call away.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left" id="contactInfo"></div>
+
+        <div class="map-placeholder reveal-right">
+          <div class="map-pin">
+            <span class="material-icons-round">local_hospital</span>
+          </div>
+          <div class="map-address">MediCare+ Medical Center</div>
+          <div class="map-sub">2400 Medical Center Drive, New York</div>
+          <button class="btn-primary" style="margin-top: 8px">
+            <span class="material-icons-round">directions</span>
+            Get Directions
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <div class="nav-logo-icon">
+              <span class="material-icons-round">local_hospital</span>
+            </div>
+            <span class="nav-logo-text">Medi<span style="color: var(--accent)">Care</span>+</span>
+          </div>
+          <p class="footer-desc">
+            Delivering world-class healthcare with compassion, innovation, and an unwavering
+            commitment to your wellbeing since 2009.
+          </p>
+          <div class="footer-social">
+            <div class="footer-social-btn"><span class="material-icons-round">facebook</span></div>
+            <div class="footer-social-btn"><span class="material-icons-round">alternate_email</span></div>
+            <div class="footer-social-btn"><span class="material-icons-round">camera_alt</span></div>
+            <div class="footer-social-btn"><span class="material-icons-round">ondemand_video</span></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="#services">Cardiology</a></li>
+            <li><a href="#services">Neurology</a></li>
+            <li><a href="#services">Oncology</a></li>
+            <li><a href="#services">Pediatrics</a></li>
+            <li><a href="#services">Ophthalmology</a></li>
+            <li><a href="#services">Orthopedics</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a>+1 (800) 555-CARE</a></li>
+            <li><a>hello@medicare-plus.com</a></li>
+            <li><a>2400 Medical Center Dr,</a></li>
+            <li><a>New York, NY 10001</a></li>
+            <li style="margin-top: 16px">
+              <a style="color: var(--accent); display: flex; align-items: center; gap: 6px">
+                <span class="material-icons-round" style="font-size: 16px">emergency</span>
+                24/7 Emergency Line
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2024 MediCare+ Health Systems. All rights reserved.
+        </div>
+        <div class="footer-legal">
+          <a>Privacy Policy</a>
+          <a>Terms of Service</a>
+          <a>HIPAA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notification -->
+  <div class="notification" id="notification">
+    <div class="notification-icon">
+      <span class="material-icons-round">check_circle</span>
+    </div>
+    <div>
+      <div class="notification-title">Appointment Requested!</div>
+      <div class="notification-msg">We'll confirm your booking within 2 hours.</div>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTopBtn">
+    <span class="material-icons-round">keyboard_arrow_up</span>
+  </button>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
